@@ -9,7 +9,7 @@
             <sparkle:version>2</sparkle:version>
             <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://takahashikeiya.com/trackpadusb/TrackPad-0.2.zip" length="1378310" type="application/octet-stream" sparkle:edSignature="lHyisVz96YdHwhrS4GtCycSFL+6hhhSYJ2mBxLc8FXTi4wulw1jKhVYzrrQxCKLyGxTYMvZHd9vmOpmgF/DEDw=="/>
+            <enclosure url="https://takahashikeiya.com/trackpadusb/TrackPad-0.2.zip" length="1329760" type="application/octet-stream" sparkle:edSignature="qkPNa18IhnXy2ftlifdJGTFBXPAKJUOL6oBQrNAf7lUSC3XJeK88a+SQL2wFv1GOB8WykOWBS2WYTwIO5BUqAA=="/>
             <sparkle:deltas>
                 <enclosure url="https://takahashikeiya.com/trackpadusb/TrackPad2-1.delta" sparkle:deltaFrom="1" length="22818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MT7kos/irnExFljob/w0cpqb/828kJ4hQsadhrMlfzdj1xf8+lJ62NgWdOsebKBWuxSu5mGLtcGX0ro0v4K5AA=="/>
             </sparkle:deltas>
