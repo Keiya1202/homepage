@@ -3,6 +3,18 @@
     <channel>
         <title>TrackpadUSBMac</title>
         <item>
+            <title>0.2</title>
+            <pubDate>Tue, 22 Dec 2026 00:04:42 +0900</pubDate>
+            <link>https://takahashikeiya.com/trackpadusb/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://takahashikeiya.com/trackpadusb/TrackPad-0.2.zip" length="1378310" type="application/octet-stream" sparkle:edSignature="lHyisVz96YdHwhrS4GtCycSFL+6hhhSYJ2mBxLc8FXTi4wulw1jKhVYzrrQxCKLyGxTYMvZHd9vmOpmgF/DEDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://takahashikeiya.com/trackpadusb/TrackPad2-1.delta" sparkle:deltaFrom="1" length="22818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MT7kos/irnExFljob/w0cpqb/828kJ4hQsadhrMlfzdj1xf8+lJ62NgWdOsebKBWuxSu5mGLtcGX0ro0v4K5AA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1</title>
             <pubDate>Mon, 21 Dec 2026 23:51:11 +0900</pubDate>
             <link>https://takahashikeiya.com/trackpadusb/</link>
