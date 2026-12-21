@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TrackpadUSBMac</title>
+        <item>
+            <title>0.1</title>
+            <pubDate>Mon, 21 Dec 2026 23:51:11 +0900</pubDate>
+            <link>https://takahashikeiya.com/trackpadusb/</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://takahashikeiya.com/trackpadusb/TrackpadUSB-0.1.zip" length="1381492" type="application/octet-stream" sparkle:edSignature="k6U93fK4VXMrZwd6rD91jn3liEdCMaboxkuISvogP+lEPdQ/67M17HNwhvBnd/WdC2f6m4lNsRBzo7StwuyEBQ=="/>
+        </item>
+    </channel>
+</rss>
