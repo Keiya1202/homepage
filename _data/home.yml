@@ -28,8 +28,10 @@ interests:
         new_tab: false
   - title: 電子工作
     text: 現在まだ学習中です。将来的には、木工と電子工作の融合を目指しているが、それに必要な基盤づくりや無線通信の知恵を得たい。USBに関してはかなり学びました。需要ないと思いますが。
+    links: []
   - title: ドライブ
     text: MTの車およびバイク。車に関しては、スポーツカーではなく、MINIやクラッシックカー。現在大型二輪免許取得へと格闘中。バイクもアメリカンなクラッシックなアナログなものが好み。煙の出ない葉巻を加えながら、優雅に海沿いを走るのが夢。
+    links: []
 dreams:
   - 飛行機の操縦
   - この世にない自作の木造小物を販売する
@@ -40,8 +42,5 @@ links:
     url: https://www.google.com/
 contacts:
   - label: メールアドレス
-    email: keiya1865@icloud.com
-    note: 問い合わせ全般
-  - label: メロポチ関連
     email: melopochiapp@gmail.com
-    note: メロポチに関するお問い合わせはこちらへ
+    note: 問い合わせ全般
