@@ -7,6 +7,47 @@ media:
   maxsize: 10MB
 
 content:
+  - name: home
+    label: トップページ
+    type: file
+    path: _data/home.yml
+    operations: { delete: false }
+    fields:
+      - { name: heading, label: 一番上の見出し, type: string, required: true }
+      - { name: intro, label: 簡単な自己紹介, type: text }
+      - name: interests
+        label: 好きなこと（what I'm into）
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{index}. {title}' } }
+        fields:
+          - { name: title, label: 項目の名前, type: string, required: true }
+          - { name: text, label: 文章, type: text }
+          - name: links
+            label: リンク（なくてもOK）
+            type: object
+            list: { collapsible: { collapsed: true, summary: '{label}' } }
+            fields:
+              - { name: note, label: リンクの前の説明, type: string }
+              - { name: label, label: リンクの文字, type: string, required: true }
+              - { name: url, label: リンク先のアドレス, type: string, required: true }
+              - { name: new_tab, label: 新しいタブで開く, type: boolean, default: true }
+      - { name: dreams, label: 将来やりたいこと, type: string, list: true }
+      - name: links
+        label: リンク集
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{label}' } }
+        fields:
+          - { name: label, label: リンクの文字, type: string, required: true }
+          - { name: url, label: リンク先のアドレス, type: string, required: true }
+      - name: contacts
+        label: お問い合わせ
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{label}：{email}' } }
+        fields:
+          - { name: label, label: 見出し, type: string, required: true }
+          - { name: email, label: メールアドレス, type: string, required: true }
+          - { name: note, label: かっこ内の説明, type: string }
+
   - name: cooking
     label: 料理
     type: collection

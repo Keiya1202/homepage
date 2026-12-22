@@ -1,4 +1,6 @@
-
+---
+# 文章は _data/home.yml にある。このファイルはデザインだけ
+---
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -16,64 +18,49 @@
 </head>
 <body>
 
-    <h1>Welcome to Keiya's Homepage!!</h1>
+    <h1>{{ site.data.home.heading | escape }}</h1>
 
     <hr>
 
     <h2>簡単な自己紹介</h2>
-    <p>こんにちは。高橋圭哉のホームページです。自分のホームページを作っています。まだ作成段階ですが、少しずつ良くしていきます。<br>
-    まずはHTMLのみ、次にCSS、最終的にはJavaScriptで徐々に飾り付けていきたいと思っています
-    </p>
+    <p>{{ site.data.home.intro | strip | escape | newline_to_br }}</p>
 
     <h2>what I'm into</h2>
     <ul>
+        <!-- 項目の数だけ、ここをくり返す -->
+        {% for item in site.data.home.interests %}
         <li>
-            <strong>料理</strong>
-            <p>自炊の料理を公開中<br><a href="cooking.html" target="_blank">料理の詳細ページはこちら</a></p>  
-        </li>      
-        <li>
-            <strong>木工のDIY</strong>
-            <p>過去の作品を公開中<br><a href="hobby.html" target="_blank">DIYの詳細ページはこちら</a></p>
-        </li>
-        <li>
-            <strong>プログラミング</strong>
-            <p>使用言語：Swift、Python少し、htmlなど<br>
-            メロポチ：AppStoreで公開中<br><a href="https://apps.apple.com/jp/app/メロポチ/id6760705753" target="_blank">メロポチのインストールはこちら</a><br>
-            TrackPad on iPhone/iPad：iPhone・iPadをMacのトラックパッドにするアプリ<br><a href="trackpadusb/">TrackPad on iPhone/iPadのページはこちら</a>
+            <strong>{{ item.title | escape }}</strong>
+            <p>{{ item.text | strip | escape | newline_to_br }}
+            {% for link in item.links %}
+            {% if link.note %}<br>{{ link.note | escape }}{% endif %}
+            {% if link.url %}<br><a href="{{ link.url | escape }}"{% if link.new_tab %} target="_blank"{% endif %}>{{ link.label | escape }}</a>{% endif %}
+            {% endfor %}
             </p>
-            
         </li>
-        <li>
-            <strong>電子工作</strong>
-            <p>現在まだ学習中です。将来的には、木工と電子工作の融合を目指しているが、それに必要な基盤づくりや無線通信の知恵を得たい。USBに関してはかなり学びました。需要ないと思いますが。</p>
-        </li>
-        <li>
-            <strong>ドライブ</strong>
-            <p>MTの車およびバイク。車に関しては、スポーツカーではなく、MINIやクラッシックカー。現在大型二輪免許取得へと格闘中。バイクもアメリカンなクラッシックなアナログなものが好み。煙の出ない葉巻を加えながら、優雅に海沿いを走るのが夢。</p>
-            
-        </li>
-        
+        {% endfor %}
     </ul>
 
     <h2>将来やりたいこと</h2>
     <ul>
-        <li>飛行機の操縦</li>
-        <li>この世にない自作の木造小物を販売する</li>
-        <li>雰囲気にこだわった喫茶店の営業</li>
-        <li>沖縄に定住</li>
+        {% for dream in site.data.home.dreams %}
+        <li>{{ dream | escape }}</li>
+        {% endfor %}
     </ul>
 
     <h2>リンク</h2>
+    {% for link in site.data.home.links %}
     <p>
-        <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Google</a>
+        <a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>
         <!-- target="_blank" は新しいタブでリンクを開くための属性 -->
         <!-- rel="noopener noreferrer" はセキュリティのための属性 -->
     </p>
+    {% endfor %}
 
     <h2>お問い合わせ</h2>
-    <p>メールアドレス: <a href="mailto:keiya1865@icloud.com">keiya1865@icloud.com</a>（問い合わせ全般）</p>
-
-    <p>メロポチ関連: <a href="mailto:melopochiapp@gmail.com">melopochiapp@gmail.com</a>（メロポチに関するお問い合わせはこちらへ）</p>
+    {% for contact in site.data.home.contacts %}
+    <p>{{ contact.label | escape }}: <a href="mailto:{{ contact.email | escape }}">{{ contact.email | escape }}</a>{% if contact.note %}（{{ contact.note | escape }}）{% endif %}</p>
+    {% endfor %}
     <hr>
 
     <p>since 2026/10/17</p>
