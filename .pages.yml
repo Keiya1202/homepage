@@ -1,0 +1,30 @@
+# Pages CMS(編集画面)の設定
+media:
+  input: images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+  rename: random
+  maxsize: 10MB
+
+content:
+  - name: cooking
+    label: 料理
+    type: collection
+    path: _cooking
+    filename: 'dish-{year}{month}{day}{hour}{minute}{second}.md'
+    create: { label: 新しい料理を追加 }
+    view:
+      fields: [title, cooked_on]
+      primary: title
+      sort: [cooked_on, title]
+      search: [title, text]
+      default: { sort: cooked_on, order: desc }
+    fields:
+      - { name: title, label: 料理の名前, type: string, required: true }
+      - { name: photo, label: 写真, type: image }
+      - { name: cooked_on, label: 作った日, type: date }
+      - { name: text, label: 文章, type: text }
+
+settings:
+  content:
+    merge: true

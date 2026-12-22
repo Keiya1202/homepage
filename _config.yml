@@ -1,0 +1,7 @@
+# GitHub Pages(Jekyll)の設定
+timezone: Asia/Tokyo
+
+# _cooking フォルダの中の1ファイルが、料理1つになる
+collections:
+  cooking:
+    output: false

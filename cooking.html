@@ -1,7 +1,12 @@
+---
+# 料理の内容は _cooking フォルダにある。このファイルはデザインだけ
+---
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <!-- スマホの画面幅に合わせて表示する -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>料理の詳細ページ</title>
     <link rel="icon" type="image/png" href="icon.png">
     <style>
@@ -10,12 +15,40 @@
             color: white;
             font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
         }
+        /* 写真は最大700px。画面が狭いときは画面幅まで縮む */
+        img {
+            width: 700px;
+            max-width: 100%;
+            height: auto;
+        }
+        /* 黒い背景でも読める明るいリンクの色 */
+        a {
+            color: #8ab4ff;
+        }
+        .dish {
+            margin-bottom: 48px;
+        }
     </style>
 </head>
 <body>
     <h1>料理の詳細ページ</h1>
-    <img src="pasta.jpg" alt="ジェノベーゼパスタの写真" width="700">
-    <p>ジェノベーゼパスタ</p>
+
+    <!-- 料理の数だけ、ここをくり返す(新しい順) -->
+    {% assign dishes = site.cooking | sort: "cooked_on" | reverse %}
+    {% for dish in dishes %}
+    <div class="dish">
+        {% if dish.photo %}
+        <img src="{{ dish.photo | escape }}" alt="{{ dish.title | escape }}の写真">
+        {% endif %}
+        <p>{{ dish.title | escape }}</p>
+        {% if dish.cooked_on %}
+        <p>{{ dish.cooked_on | date: "%Y/%m/%d" }}</p>
+        {% endif %}
+        {% if dish.text %}
+        <p>{{ dish.text | strip | escape | newline_to_br }}</p>
+        {% endif %}
+    </div>
+    {% endfor %}
 
     <p>現在まだ作成中です。更新までお待ちください。</p>
 
